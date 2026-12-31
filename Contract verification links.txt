@@ -1,0 +1,18 @@
+ToonBid - smart contract verification evidence
+Network: Ethereum Sepolia testnet (chain ID 11155111)
+Block explorer: Etherscan (sepolia.etherscan.io); also verified on Sourcify
+
+Each link opens the contract's "Contract" tab, which shows
+"Contract Source Code Verified (Exact Match)" and the published Solidity source.
+
+ToonToken (ERC-20)
+0xbE9C3A68997E8253558E88E94b072B231EF8DCEA
+https://sepolia.etherscan.io/address/0xbE9C3A68997E8253558E88E94b072B231EF8DCEA#code
+
+ToonCharacters (ERC-721 + ERC-2981)
+0x2215238e94fD8EDBf48C7F0A05EA472cD9e16f08
+https://sepolia.etherscan.io/address/0x2215238e94fD8EDBf48C7F0A05EA472cD9e16f08#code
+
+ToonAuctionHouse
+0x000BCf05F9404B2e8e33E1a494CD6229a1F381dd
+https://sepolia.etherscan.io/address/0x000BCf05F9404B2e8e33E1a494CD6229a1F381dd#code
